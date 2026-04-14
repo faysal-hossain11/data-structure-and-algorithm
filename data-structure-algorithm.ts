@@ -20,3 +20,5 @@ const bubbleSort = (arr: number[]) => {
 }
 const myArray = [3, 9, 1, 5];
 console.log("Bubble Sort ", bubbleSort(myArray));
+
+
